@@ -168,7 +168,7 @@ int fileNewClaim(List<Policy> policies, List<Claim> claims, int nextClaimId) {
   String? amountInput = stdin.readLineSync();
   double? claimAmount = parseAmount(amountInput);
 
-  if (claimAmount == null || claimAmount >= 0) {
+  if (claimAmount == null || claimAmount <= 0) {
     print('--> [Error] Invalid claim amount. Please enter a positive number.');
     return nextClaimId;
   }
