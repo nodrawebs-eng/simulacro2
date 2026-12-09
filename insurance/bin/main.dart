@@ -12,7 +12,7 @@ void main() {
       coverageAmount: AppConstants.defaultAutoInsuranceCoverage,
       status: 'active',
       startDate: DateTime(2023, 1, 15),
-    ),
+    ), 
     Policy(
       id: AppConstants.defaultHealthInsuranceId,
       name: AppConstants.defaultHealthInsuranceName,
